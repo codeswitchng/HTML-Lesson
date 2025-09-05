@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="creator" content="Codeswitch NG">
+        <meta name="contact" content="this is our contact page">
+        <title>Contact Us</title>
+        <link rel="icon" href="html.png">
+    </head>
+
+    <body>
+
+        <article id="contact">
+            <h2>Contact CodeSwitch NG</h2>
+            <p>Feel free to contact me</p>
+
+            <form action="">
+                <fieldset>
+                    <legend>Tell us about yourself</legend>
+                        <div>
+                            <label for="firstName">First Name</label>
+                            <input type="text" name="firstName" id="firstName" placeholder="Tunde" required>
+                        </div>
+                    
+                        <div>
+                            <label for="lastName">Last Name</label>
+                            <input type="text" name="lastName" id="lastName" placeholder="Ojo" required>
+                        </div>
+
+                        <div>
+                            <label for="password">Password:</label>
+                            <input type="password" name="password" id="password" placeholder="your password" required>
+                        </div>
+
+                        <div>
+                            <label for="phoneNumber">Phone Number:</label>
+                            <input type="tel" name="phoneNumber" id="phoneNumber" placeholder="your phoneNumber" required>
+                        </div>
+
+                        <div>
+                            <label for="number">Choose a Number:</label>
+                            <input type="number" name="number" id="number" min="500" max="1500" step="100" value="1000">
+                        </div>
+
+                        <div>
+                            <label for="favoriteFruit">Favorite Fruit:</label>
+                            <select name="favoriteFruit" id="favoriteFruit">
+                                <option value="mango">Mango</option>
+                                <option value="apple" selected>Apple</option>
+                                <option value="banana">Banana</option>
+                                <option value="orange">Orange</option>
+                                <option value="guava">Guava</option>
+                                <option value="others">Others</option>
+                            </select>
+                        </div>
+
+                    <!-- <p>
+                            <label for="fruit">Favorite Fruit:</label>
+                            <input type="text" name="fruit" id="fruit" list="fruit-list">
+                            <datalist id="fruit-list"> 
+                                <option value="mango">
+                                <option value="apple">
+                                <option value="banana">
+                                <option value="orange">
+                                <option value="guava">
+                                <option value="others">
+                            </datalist>
+                        </p> -->
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Input Type: Radio</legend>
+                    <div>
+                        <input type="radio" name="food" id="amala" value="amala">
+                        <label for="amala">Amala</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" name="food" id="fufu" value="fufu">
+                        <label for="fufu">Fufu</label>
+                    </div>
+                </fieldset>
+
+                  <br>
+
+                <fieldset>
+                    <legend>Input Type: Checkbox</legend>
+                    <div>
+                        <input type="checkbox" name="pets" id="dog" value="dog">
+                        <label for="dog">Dog</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" name="pets" id="cat" value="cat">
+                        <label for="cat">Cat</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" name="pets" id="fish" value="fish">
+                        <label for="fish">Fish</label>
+                    </div>
+
+                     <div>
+                        <input type="checkbox" name="pets" id="otherPets" value="otherPets">
+                        <label for="otherPets">other Pets</label>
+                    </div>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Send a Text Message</legend>
+                    <label for="Message">Write your Message</label>
+                    <textarea name="message" id="message" cols="50" rows="20" placeholder="type your message"></textarea>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Now</button>
+                <button type="reset">Reset</button>
+            </form>
+        </article>
+    
+    </body>
+
+</html>
